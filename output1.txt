@@ -1,0 +1,14 @@
+Loading Tiny Shakespeare from https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt...
+Loaded 1115394 characters.
+Initializing embedding model: sentence-transformers/all-MiniLM-L6-v2...
+Embedding model initialized.
+
+--- Implementing Token-based Chunking (TokenTextSplitter) ---
+Token-based chunker produced 677 chunks.
+Average token chunk length: 1881.30 chars.
+
+--- Retrieving with Token-based Chunking ---
+Query: 'Who are the two feuding houses?'
+Query embedding dimension: (384,)
+Query embedding (first 8 values): [-0.0041  0.0067 -0.0163  0.0026 -0.0501  0.0021 -0.0269 -0.0752]
+Retrieval latency: 35.60 ms
